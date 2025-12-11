@@ -1,0 +1,97 @@
+/* Base page styles (from starter CSS: colors, font, reset) */
+body {                         /* basic page setup */
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f7f7f7;
+  color: #222;
+}
+
+/* Page-level grid container
+   — topic: CSS Grid, display: grid, template rows/columns */
+.page-grid {
+  display: grid;                          /* use CSS Grid layout */
+  grid-template-columns: 200px 1fr 260px; /* grid-template-columns slide */
+  grid-template-rows: auto auto 1fr auto; /* grid-template-rows slide */
+  gap: 12px;                              /* grid gap/row-gap/column-gap */
+  padding: 12px;
+}
+
+/* Place major regions using grid lines
+   — topic: grid lines, grid-column, grid-row */
+header {
+  grid-column: 1 / 4;   /* spans all 3 columns (line 1 to 4) */
+  grid-row: 1 / 2;
+}
+
+#logo {
+  grid-column: 1 / 2;   /* left column, second row */
+  grid-row: 2 / 3;
+}
+
+nav {
+  grid-column: 2 / 4;   /* middle + right columns, second row */
+  grid-row: 2 / 3;
+}
+
+main {
+  grid-column: 1 / 4;   /* full-width content row */
+  grid-row: 3 / 4;
+}
+
+footer {
+  grid-column: 1 / 4;   /* full-width footer row */
+  grid-row: 4 / 5;
+}
+
+/* Existing starter styles from style-2.css (box styling, not layout) */
+header, nav, main, footer, aside, section {
+  background: #ffffff;
+  border: 1px solid #dcdcdc;
+  margin: 12px;
+  padding: 16px;
+}
+
+h1, h2, h3 {
+  margin-top: 0;
+}
+
+#logo {
+  width: 160px;
+  height: 160px;
+  border: 1px solid #dcdcdc;
+  margin: 12px;
+}
+
+nav ul {
+  margin: 0;
+  padding-left: 24px;
+}
+
+img {
+  border: 1px solid #e0e0e0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 8px;
+}
+
+table, th, td {
+  border: 1px solid #cfcfcf;
+}
+
+th, td {
+  padding: 8px;
+  text-align: left;
+}
+
+a {
+  color: #0645ad;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
